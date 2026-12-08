@@ -1,0 +1,127 @@
+{
+  "sortie_id": "SORTIE-20261207-A1",
+  "jumper": {
+    "callsign": "FALCON-07",
+    "license_tier": "C",
+    "exit_weight_lb": 205.0,
+    "canopy_area_sqft": 150.0,
+    "requested_crosswind_limit_kt": 16.0,
+    "target_landing_utc": 1733580120
+  },
+  "candidates": [
+    {
+      "pad_id": "PAD-TURF-ALPHA",
+      "surface_type": "turf",
+      "base_suitability": 0.93,
+      "surface_gust_shear_kt": 4.1,
+      "turbulence_index": 0.17,
+      "obstacle_clearance_m": 166.0,
+      "instant_crosswind_kt": 8.4,
+      "telemetry_utc": 1733580090,
+      "maintenance_windows": [
+        {"start_utc": 1733583600, "end_utc": 1733585400, "reason": "windcone_check"}
+      ],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-SAND-BRAVO",
+      "surface_type": "packed_sand",
+      "base_suitability": 0.88,
+      "surface_gust_shear_kt": 4.9,
+      "turbulence_index": 0.22,
+      "obstacle_clearance_m": 150.0,
+      "instant_crosswind_kt": 10.1,
+      "telemetry_utc": 1733580060,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-GRAVEL-CHARLIE",
+      "surface_type": "gravel_pad",
+      "base_suitability": 0.82,
+      "surface_gust_shear_kt": 6.1,
+      "turbulence_index": 0.29,
+      "obstacle_clearance_m": 135.0,
+      "instant_crosswind_kt": 11.5,
+      "telemetry_utc": 1733580050,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-PEA-DELTA",
+      "surface_type": "pea_gravel",
+      "base_suitability": 0.90,
+      "surface_gust_shear_kt": 3.4,
+      "turbulence_index": 0.13,
+      "obstacle_clearance_m": 182.0,
+      "instant_crosswind_kt": 7.1,
+      "telemetry_utc": 1733580100,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-TURF-ECHO",
+      "surface_type": "turf",
+      "base_suitability": 0.91,
+      "surface_gust_shear_kt": 4.4,
+      "turbulence_index": 0.19,
+      "obstacle_clearance_m": 156.0,
+      "instant_crosswind_kt": 8.9,
+      "telemetry_utc": 1733580080,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-SAND-FOXTROT",
+      "surface_type": "packed_sand",
+      "base_suitability": 0.85,
+      "surface_gust_shear_kt": 5.5,
+      "turbulence_index": 0.25,
+      "obstacle_clearance_m": 142.0,
+      "instant_crosswind_kt": 10.6,
+      "telemetry_utc": 1733580030,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-GRAVEL-GOLF",
+      "surface_type": "gravel_pad",
+      "base_suitability": 0.79,
+      "surface_gust_shear_kt": 6.7,
+      "turbulence_index": 0.32,
+      "obstacle_clearance_m": 126.0,
+      "instant_crosswind_kt": 12.2,
+      "telemetry_utc": 1733579980,
+      "maintenance_windows": [],
+      "crosswind_windows": [
+        {"start_utc": 1733580000, "end_utc": 1733580240, "peak_crosswind_kt": 19.5}
+      ]
+    },
+    {
+      "pad_id": "PAD-PEA-HOTEL",
+      "surface_type": "pea_gravel",
+      "base_suitability": 0.86,
+      "surface_gust_shear_kt": 3.8,
+      "turbulence_index": 0.15,
+      "obstacle_clearance_m": 174.0,
+      "instant_crosswind_kt": 7.8,
+      "telemetry_utc": 1733580070,
+      "maintenance_windows": [
+        {"start_utc": 1733580120, "end_utc": 1733580420, "reason": "sock_pole_rigging"}
+      ],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-TURF-INDIA",
+      "surface_type": "turf",
+      "base_suitability": 0.84,
+      "surface_gust_shear_kt": 5.1,
+      "turbulence_index": 0.22,
+      "obstacle_clearance_m": 146.0,
+      "instant_crosswind_kt": 9.4,
+      "telemetry_utc": 1733580040,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    }
+  ]
+}

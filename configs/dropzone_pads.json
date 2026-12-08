@@ -1,0 +1,154 @@
+{
+  "dropzone_id": "DZ-WEST-01",
+  "reference_elevation_ft": 1420,
+  "pads": [
+    {
+      "pad_id": "PAD-TURF-ALPHA",
+      "sector": "North-Main",
+      "surface_type": "turf",
+      "base_suitability": 0.92,
+      "surface_gust_shear_kt": 4.2,
+      "turbulence_index": 0.18,
+      "obstacle_clearance_m": 165.0,
+      "instant_crosswind_kt": 8.5,
+      "telemetry_utc": 1733580000,
+      "maintenance_windows": [
+        {
+          "start_utc": 1733583600,
+          "end_utc": 1733585400,
+          "reason": "windcone_bearing_calibration"
+        }
+      ],
+      "crosswind_windows": [
+        {
+          "start_utc": 1733581800,
+          "end_utc": 1733582700,
+          "peak_crosswind_kt": 16.4
+        }
+      ]
+    },
+    {
+      "pad_id": "PAD-SAND-BRAVO",
+      "sector": "South-Basin",
+      "surface_type": "packed_sand",
+      "base_suitability": 0.87,
+      "surface_gust_shear_kt": 5.1,
+      "turbulence_index": 0.24,
+      "obstacle_clearance_m": 148.0,
+      "instant_crosswind_kt": 10.2,
+      "telemetry_utc": 1733579940,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-GRAVEL-CHARLIE",
+      "sector": "East-Apron",
+      "surface_type": "gravel_pad",
+      "base_suitability": 0.81,
+      "surface_gust_shear_kt": 6.4,
+      "turbulence_index": 0.31,
+      "obstacle_clearance_m": 132.0,
+      "instant_crosswind_kt": 11.8,
+      "telemetry_utc": 1733579880,
+      "maintenance_windows": [
+        {
+          "start_utc": 1733579000,
+          "end_utc": 1733580100,
+          "reason": "anemometer_mast_swap"
+        }
+      ],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-PEA-DELTA",
+      "sector": "Student-Bowl",
+      "surface_type": "pea_gravel",
+      "base_suitability": 0.89,
+      "surface_gust_shear_kt": 3.5,
+      "turbulence_index": 0.14,
+      "obstacle_clearance_m": 180.0,
+      "instant_crosswind_kt": 7.4,
+      "telemetry_utc": 1733580020,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-TURF-ECHO",
+      "sector": "Center-Bowl",
+      "surface_type": "turf",
+      "base_suitability": 0.90,
+      "surface_gust_shear_kt": 4.6,
+      "turbulence_index": 0.20,
+      "obstacle_clearance_m": 154.0,
+      "instant_crosswind_kt": 9.0,
+      "telemetry_utc": 1733579990,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-SAND-FOXTROT",
+      "sector": "West-Dune",
+      "surface_type": "packed_sand",
+      "base_suitability": 0.84,
+      "surface_gust_shear_kt": 5.8,
+      "turbulence_index": 0.27,
+      "obstacle_clearance_m": 139.0,
+      "instant_crosswind_kt": 10.8,
+      "telemetry_utc": 1733579960,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-GRAVEL-GOLF",
+      "sector": "Hangar-Strip",
+      "surface_type": "gravel_pad",
+      "base_suitability": 0.78,
+      "surface_gust_shear_kt": 6.9,
+      "turbulence_index": 0.34,
+      "obstacle_clearance_m": 124.0,
+      "instant_crosswind_kt": 12.1,
+      "telemetry_utc": 1733579920,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-PEA-HOTEL",
+      "sector": "Training-Target",
+      "surface_type": "pea_gravel",
+      "base_suitability": 0.86,
+      "surface_gust_shear_kt": 3.9,
+      "turbulence_index": 0.16,
+      "obstacle_clearance_m": 172.0,
+      "instant_crosswind_kt": 7.9,
+      "telemetry_utc": 1733580010,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-TURF-INDIA",
+      "sector": "Reserve-North",
+      "surface_type": "turf",
+      "base_suitability": 0.83,
+      "surface_gust_shear_kt": 5.3,
+      "turbulence_index": 0.23,
+      "obstacle_clearance_m": 144.0,
+      "instant_crosswind_kt": 9.8,
+      "telemetry_utc": 1733579970,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-SAND-JULIET",
+      "sector": "Runway-Shoulder",
+      "surface_type": "packed_sand",
+      "base_suitability": 0.76,
+      "surface_gust_shear_kt": 7.1,
+      "turbulence_index": 0.36,
+      "obstacle_clearance_m": 118.0,
+      "instant_crosswind_kt": 13.0,
+      "telemetry_utc": 1733579900,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    }
+  ]
+}

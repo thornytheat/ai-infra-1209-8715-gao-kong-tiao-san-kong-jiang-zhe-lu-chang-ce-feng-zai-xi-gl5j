@@ -1,0 +1,90 @@
+{
+  "sortie_id": "SORTIE-DEGRADED-EDGE",
+  "jumper": {
+    "callsign": "\ufeff\u200bＳＫＹ－０９🪂",
+    "license_tier": "ｂ",
+    "exit_weight_lb": 182.0,
+    "canopy_area_sqft": 170.0,
+    "requested_crosswind_limit_kt": 14.0,
+    "target_landing_utc": 1733581000
+  },
+  "extreme_logit_probe": [500.0, 499.0, -500.0, -498.5],
+  "candidates": [
+    {
+      "pad_id": "\ufeffPAD-OFFSET-TURF\u200b",
+      "surface_type": "Ｔｕｒｆ",
+      "base_suitability": 0.91,
+      "surface_gust_shear_kt": 100004.2,
+      "turbulence_index": 100000.18,
+      "obstacle_clearance_m": 160.0,
+      "instant_crosswind_kt": 9.5,
+      "telemetry_utc": 1733580960,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-OFFSET-SAND",
+      "surface_type": "packed_sand",
+      "base_suitability": 0.86,
+      "surface_gust_shear_kt": 100005.1,
+      "turbulence_index": 100000.24,
+      "obstacle_clearance_m": 160.0,
+      "instant_crosswind_kt": 10.4,
+      "telemetry_utc": 1733580940,
+      "maintenance_windows": [
+        {"start_utc": 1733580700, "end_utc": 1733581000, "reason": "boundary_end_open_clearance"}
+      ],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-EXCLUDED-START",
+      "surface_type": "gravel_pad",
+      "base_suitability": 0.94,
+      "surface_gust_shear_kt": 100003.9,
+      "turbulence_index": 100000.15,
+      "obstacle_clearance_m": 160.0,
+      "instant_crosswind_kt": 8.0,
+      "telemetry_utc": 1733580990,
+      "maintenance_windows": [
+        {"start_utc": 1733581000, "end_utc": 1733581300, "reason": "boundary_start_closed_lock"}
+      ],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-OOD-MICROBURST",
+      "surface_type": "pea_gravel",
+      "base_suitability": 0.72,
+      "surface_gust_shear_kt": 100085.0,
+      "turbulence_index": 100009.50,
+      "obstacle_clearance_m": 160.0,
+      "instant_crosswind_kt": 11.2,
+      "telemetry_utc": 1733580980,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-OFFSET-PEA",
+      "surface_type": "pea_gravel",
+      "base_suitability": 0.85,
+      "surface_gust_shear_kt": 100004.6,
+      "turbulence_index": 100000.20,
+      "obstacle_clearance_m": 160.0,
+      "instant_crosswind_kt": 9.1,
+      "telemetry_utc": 1733580950,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    },
+    {
+      "pad_id": "PAD-OFFSET-GRAVEL",
+      "surface_type": "gravel_pad",
+      "base_suitability": 0.83,
+      "surface_gust_shear_kt": 100005.4,
+      "turbulence_index": 100000.26,
+      "obstacle_clearance_m": 160.0,
+      "instant_crosswind_kt": 11.0,
+      "telemetry_utc": 1733580930,
+      "maintenance_windows": [],
+      "crosswind_windows": []
+    }
+  ]
+}

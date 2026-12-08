@@ -1,0 +1,36 @@
+{
+  "active_policy_id": "dz-dispatch-default",
+  "policies": [
+    {
+      "policy_id": "dz-dispatch-default",
+      "version": 1,
+      "status": "active",
+      "author": "dropzone-safety-officer",
+      "change_note": "Initial calibrated landing-pad scoring, surface scatter, and crosswind rerank policy",
+      "payload": {
+        "temperature": 1.25,
+        "energy_ood_threshold": 2.40,
+        "max_feature_radius": 2.95,
+        "min_calibrated_confidence": 0.22,
+        "logit_weights": {
+          "shear_z": -0.85,
+          "turbulence_z": -0.95,
+          "clearance_z": 0.75,
+          "wing_loading_margin": 0.90,
+          "base_suitability": 2.10
+        },
+        "surface_weights": {
+          "turf": 0.40,
+          "packed_sand": 0.25,
+          "gravel_pad": 0.20,
+          "pea_gravel": 0.15
+        },
+        "window_size": 3,
+        "max_per_surface_in_window": 1,
+        "freshness_half_life_sec": 300.0,
+        "freshness_weight": 0.35,
+        "top_k": 6
+      }
+    }
+  ]
+}

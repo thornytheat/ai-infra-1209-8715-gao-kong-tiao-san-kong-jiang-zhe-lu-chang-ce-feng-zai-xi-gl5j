@@ -1,0 +1,18 @@
+{
+  "eval_id": "EVAL-SORTIE-20261207",
+  "k": 6,
+  "relevance_grades": {
+    "PAD-TURF-ALPHA": 3,
+    "PAD-PEA-DELTA": 3,
+    "PAD-TURF-ECHO": 2,
+    "PAD-SAND-BRAVO": 2,
+    "PAD-SAND-FOXTROT": 2,
+    "PAD-GRAVEL-CHARLIE": 1,
+    "PAD-TURF-INDIA": 1,
+    "PAD-GRAVEL-GOLF": 0,
+    "PAD-PEA-HOTEL": 0
+  },
+  "expected_min_ndcg": 0.70,
+  "expected_min_surface_entropy": 1.20,
+  "expected_min_compliance": 1.0
+}
